@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/23 | [21 requests to a sleeping app](https://github.com/deploypop/.github/blob/main/build-log/README.md#2026-12-23) | 21 个并发请求全部成功，网关原型只唤醒了一个实例。 |
-| 12/23 | [20 sandboxes on one host](https://github.com/deploypop/.github/blob/main/build-log/README.md#2026-12-23) | 一台机器跑了 20 个轻量 Node.js 服务，各有独立沙箱。 |
-| 12/22 | [A preview before upload](https://github.com/deploypop/.github/blob/main/build-log/README.md#2026-12-22) | 不运行项目脚本，也能在本地列出待上传的文件。 |
+| 12/23 | [Can object storage hold our images?](https://github.com/deploypop/.github/blob/main/build-log/README.md#can-object-storage-hold-our-images) | 我们用同一个私有镜像仓库 Zot，分别把镜像存到本地盘和对象存储。 |
+| 12/23 | [Does a creator need a Git repository to deploy?](https://github.com/deploypop/.github/blob/main/build-log/README.md#does-a-creator-need-a-git-repository-to-deploy) | 设计上，CLI 可以直接上传项目快照，所有应用共用一套镜像仓库服务，每个应用有自己的仓库路径。 |
+| 12/23 | [Can several apps share a runtime host?](https://github.com/deploypop/.github/blob/main/build-log/README.md#can-several-apps-share-a-runtime-host) | 我们在一台运行机上同时启动了 20 个轻量 Node.js 测试服务，每个服务都有自己的 gVisor 沙箱和网络。 |
 
 <!-- deploypop:end -->
