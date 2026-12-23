@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/23 | [One workspace across two devices](https://github.com/deploypop/.github/blob/main/build-log/README.md#one-workspace-across-two-devices) | CLI 已公开，测试邮箱登录时两个设备会话共用一个个人工作区，外部邮件送达仍待验证。 |
-| 12/23 | [The first Go server checks](https://github.com/deploypop/.github/blob/main/build-log/README.md#the-first-go-server-checks) | 我们公开了 Go 服务端，12 张核心表通过本地和 Linux 测试，登录与发布接口仍待接入。 |
-| 12/23 | [Files after a Kanboard upgrade](https://github.com/deploypop/.github/blob/main/build-log/README.md#files-after-a-kanboard-upgrade) | 在为 Kanboard 预设规则的私网原型中，一条命令用 40.82 秒完成了建库、建卷和发布。 |
+| 12/24 | [Verified updates and rollback](https://github.com/deploypop/.github/blob/main/build-log/README.md#verified-updates-and-rollback) | 三机私有环境实测，应用原址更新后，构建和启动失败都保留了旧版，指定回滚无需重新构建。 |
+| 12/24 | [Isolated builds and image delivery](https://github.com/deploypop/.github/blob/main/build-log/README.md#isolated-builds-and-image-delivery) | 三机实测中，静态站、Vite 和 Node.js 都通过 CLI 完成镜像交付，运行验证当时由脚本完成。 |
+| 12/23 | [Source uploads from a project folder](https://github.com/deploypop/.github/blob/main/build-log/README.md#source-uploads-from-a-project-folder) | 本地实测静态站、Vite 和 Node.js 项目都能直接上传到构建队列，尚未构建或上线。 |
 
 <!-- deploypop:end -->
