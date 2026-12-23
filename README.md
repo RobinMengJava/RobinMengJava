@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/23 | [Can object storage hold our images?](https://github.com/deploypop/.github/blob/main/build-log/README.md#can-object-storage-hold-our-images) | 我们用同一个私有镜像仓库 Zot，分别把镜像存到本地盘和对象存储。 |
-| 12/23 | [Does a creator need a Git repository to deploy?](https://github.com/deploypop/.github/blob/main/build-log/README.md#does-a-creator-need-a-git-repository-to-deploy) | 设计上，CLI 可以直接上传项目快照，所有应用共用一套镜像仓库服务，每个应用有自己的仓库路径。 |
-| 12/23 | [Can several apps share a runtime host?](https://github.com/deploypop/.github/blob/main/build-log/README.md#can-several-apps-share-a-runtime-host) | 我们在一台运行机上同时启动了 20 个轻量 Node.js 测试服务，每个服务都有自己的 gVisor 沙箱和网络。 |
+| 12/23 | [One workspace across two devices](https://github.com/deploypop/.github/blob/main/build-log/README.md#one-workspace-across-two-devices) | CLI 已公开，测试邮箱登录时两个设备会话共用一个个人工作区，外部邮件送达仍待验证。 |
+| 12/23 | [The first Go server checks](https://github.com/deploypop/.github/blob/main/build-log/README.md#the-first-go-server-checks) | 我们公开了 Go 服务端，12 张核心表通过本地和 Linux 测试，登录与发布接口仍待接入。 |
+| 12/23 | [Files after a Kanboard upgrade](https://github.com/deploypop/.github/blob/main/build-log/README.md#files-after-a-kanboard-upgrade) | 在为 Kanboard 预设规则的私网原型中，一条命令用 40.82 秒完成了建库、建卷和发布。 |
 
 <!-- deploypop:end -->
