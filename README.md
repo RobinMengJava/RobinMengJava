@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/24 | [Deploying with npx](https://github.com/deploypop/.github/blob/main/build-log/README.md#deploying-with-npx) | npm 首版已发布，macOS 空环境实测，受邀用户用一条命令部署，再次部署免收验证码并沿用原链接。 |
-| 12/24 | [Email sign-in during deployment](https://github.com/deploypop/.github/blob/main/build-log/README.md#email-sign-in-during-deployment) | 受邀账号实测，Gmail 收到验证码后在同一条命令中完成部署，原址更新无需再次收信。 |
-| 12/24 | [Sharing a verified HTTPS link](https://github.com/deploypop/.github/blob/main/build-log/README.md#sharing-a-verified-https-link) | 受控内测中，一条命令部署了微软开源植物园，原址更新后故意让构建失败，旧版仍可访问。 |
+| 12/24 | [Full page load times](https://github.com/deploypop/.github/blob/main/build-log/README.md#full-page-load-times) | 香港单一网络出口实测，单独给静态资源加 CDN 反而拖慢首访，同域方案也未稳定胜过直连。 |
+| 12/24 | [Prewarming changed assets](https://github.com/deploypop/.github/blob/main/build-log/README.md#prewarming-changed-assets) | 植物园试点实测，首次自动预热 16 项，换图 1 项，重复部署 0 项，回滚 1 项。 |
+| 12/24 | [Versioned static assets](https://github.com/deploypop/.github/blob/main/build-log/README.md#versioned-static-assets) | 植物园试点实测，替换一张同名图片后，另外 15 个资源地址不变，回滚也恢复了原图。 |
 
 <!-- deploypop:end -->
