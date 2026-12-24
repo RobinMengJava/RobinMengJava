@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/24 | [Full page load times](https://github.com/deploypop/.github/blob/main/build-log/README.md#full-page-load-times) | 香港单一网络出口实测，单独给静态资源加 CDN 反而拖慢首访，同域方案也未稳定胜过直连。 |
-| 12/24 | [Prewarming changed assets](https://github.com/deploypop/.github/blob/main/build-log/README.md#prewarming-changed-assets) | 植物园试点实测，首次自动预热 16 项，换图 1 项，重复部署 0 项，回滚 1 项。 |
-| 12/24 | [Versioned static assets](https://github.com/deploypop/.github/blob/main/build-log/README.md#versioned-static-assets) | 植物园试点实测，替换一张同名图片后，另外 15 个资源地址不变，回滚也恢复了原图。 |
+| 12/24 | [First run from the README](https://github.com/deploypop/.github/blob/main/build-log/README.md#first-run-from-the-readme) | 空缓存实测，按新版 README 安装 CLI 0.1.1 后，无需登录就能预览文件，项目没有上传。 |
+| 12/24 | [Same link demo](https://github.com/deploypop/.github/blob/main/build-log/README.md#same-link-demo) | 双语官网草图加入 18 秒发布演示，Chrome 离线实测可暂停、重播和分段跳转。 |
+| 12/24 | [Mobile headings in two languages](https://github.com/deploypop/.github/blob/main/build-log/README.md#mobile-headings-in-two-languages) | 在 Chrome 模拟的 320 像素宽度下，官网标题初稿中文占两行，英文占四行。 |
 
 <!-- deploypop:end -->
