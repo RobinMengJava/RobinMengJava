@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
+| 12/24 | [Automatic MySQL and PostgreSQL setup](https://github.com/deploypop/.github/blob/main/build-log/README.md#automatic-mysql-and-postgresql-setup) | 单机实测，两个开源项目自动建库后，原址更新和分别重建应用、数据库容器都保留了记录。 |
 | 12/24 | [SQLite and attachment retention](https://github.com/deploypop/.github/blob/main/build-log/README.md#sqlite-and-attachment-retention) | 单机实测，原址更新和容器重建后 SQLite 记录与附件均保留，两次切换都有短暂中断。 |
 | 12/24 | [Database and file checks before deploy](https://github.com/deploypop/.github/blob/main/build-log/README.md#database-and-file-checks-before-deploy) | 本地实测 20 个开源项目目录，CLI 能提示数据库与附件需求，当时还没有自动建库或挂卷。 |
-| 12/24 | [Runtime recovery and logs](https://github.com/deploypop/.github/blob/main/build-log/README.md#runtime-recovery-and-logs) | 三机私有实测，程序崩溃、运行机重启和网关重启后均在原址恢复，期间有短暂中断。 |
 
 <!-- deploypop:end -->
