@@ -10,7 +10,7 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/24 | [Sharing a first web page](https://github.com/deploypop/.github/blob/main/build-log/README.md#sharing-a-first-web-page) | 本地演示模拟了把电脑上的摄影邀请页发给朋友、在手机上打开的过程，没有上传文件。 |
+| 12/24 | [Sharing a first web page](https://github.com/deploypop/.github/blob/main/build-log/README.md#sharing-a-first-web-page) | 双语官网原型已实测首次发布演示，能打开野餐邀请查看集合点，全程没有上传文件或发送消息。 |
 | 12/24 | [Rebuilding CLI 0.1.1 from the Git tag](https://github.com/deploypop/.github/blob/main/build-log/README.md#rebuilding-cli-011-from-the-git-tag) | 实测从 GitHub 的 v0.1.1 标签下载源码重新打包，所得文件与 npm 正式包的 SHA-512 一致。 |
 | 12/24 | [First run from the README](https://github.com/deploypop/.github/blob/main/build-log/README.md#first-run-from-the-readme) | 空缓存实测，按新版 README 安装 CLI 0.1.1 后，无需登录就能预览文件，项目没有上传。 |
 
