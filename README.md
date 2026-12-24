@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/24 | [Sharing a first web page](https://github.com/deploypop/.github/blob/main/build-log/README.md#sharing-a-first-web-page) | 双语官网原型已实测首次发布演示，能打开野餐邀请查看集合点，全程没有上传文件或发送消息。 |
+| 12/24 | [Publishing our homepage with DeployPop](https://github.com/deploypop/.github/blob/main/build-log/README.md#publishing-our-homepage-with-deploypop) | 我们用 DeployPop 发布了中英文官网，两段录像按需加载，野餐示例仍然可以独立访问。 |
+| 12/24 | [Sharing a first web page](https://github.com/deploypop/.github/blob/main/build-log/README.md#sharing-a-first-web-page) | 实测在已配置的 Codex 项目里用一句话重新发布野餐页，点一次授权后拿到专属短网址。 |
 | 12/24 | [Rebuilding CLI 0.1.1 from the Git tag](https://github.com/deploypop/.github/blob/main/build-log/README.md#rebuilding-cli-011-from-the-git-tag) | 实测从 GitHub 的 v0.1.1 标签下载源码重新打包，所得文件与 npm 正式包的 SHA-512 一致。 |
-| 12/24 | [First run from the README](https://github.com/deploypop/.github/blob/main/build-log/README.md#first-run-from-the-readme) | 空缓存实测，按新版 README 安装 CLI 0.1.1 后，无需登录就能预览文件，项目没有上传。 |
 
 <!-- deploypop:end -->
