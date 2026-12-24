@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
+| 12/24 | [Rebuilding CLI 0.1.1 from the Git tag](https://github.com/deploypop/.github/blob/main/build-log/README.md#rebuilding-cli-011-from-the-git-tag) | 实测从 GitHub 的 v0.1.1 标签下载源码重新打包，所得文件与 npm 正式包的 SHA-512 一致。 |
 | 12/24 | [First run from the README](https://github.com/deploypop/.github/blob/main/build-log/README.md#first-run-from-the-readme) | 空缓存实测，按新版 README 安装 CLI 0.1.1 后，无需登录就能预览文件，项目没有上传。 |
 | 12/24 | [Same link demo](https://github.com/deploypop/.github/blob/main/build-log/README.md#same-link-demo) | 双语官网草图加入 18 秒发布演示，Chrome 离线实测可暂停、重播和分段跳转。 |
-| 12/24 | [Mobile headings in two languages](https://github.com/deploypop/.github/blob/main/build-log/README.md#mobile-headings-in-two-languages) | 在 Chrome 模拟的 320 像素宽度下，官网标题初稿中文占两行，英文占四行。 |
 
 <!-- deploypop:end -->
