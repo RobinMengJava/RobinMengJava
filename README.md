@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/24 | [Database and file checks before deploy](https://github.com/deploypop/.github/blob/main/build-log/README.md#database-and-file-checks-before-deploy) | 本地实测 20 个开源项目目录，CLI 能提示数据库与附件需求，尚未自动建库或挂卷。 |
+| 12/24 | [SQLite and attachment retention](https://github.com/deploypop/.github/blob/main/build-log/README.md#sqlite-and-attachment-retention) | 单机实测，原址更新和容器重建后 SQLite 记录与附件均保留，两次切换都有短暂中断。 |
+| 12/24 | [Database and file checks before deploy](https://github.com/deploypop/.github/blob/main/build-log/README.md#database-and-file-checks-before-deploy) | 本地实测 20 个开源项目目录，CLI 能提示数据库与附件需求，当时还没有自动建库或挂卷。 |
 | 12/24 | [Runtime recovery and logs](https://github.com/deploypop/.github/blob/main/build-log/README.md#runtime-recovery-and-logs) | 三机私有实测，程序崩溃、运行机重启和网关重启后均在原址恢复，期间有短暂中断。 |
-| 12/24 | [Verified updates and rollback](https://github.com/deploypop/.github/blob/main/build-log/README.md#verified-updates-and-rollback) | 三机私有环境实测，应用原址更新后，构建和启动失败都保留了旧版，指定回滚无需重新构建。 |
 
 <!-- deploypop:end -->
