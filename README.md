@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
+| 12/25 | [Choosing a subdomain and finding an app](https://github.com/deploypop/.github/blob/main/build-log/README.md#choosing-a-subdomain-and-finding-an-app) | 本机原型已验证自选子域名和按名字找回应用，正式官网尚未上线这两项功能。 |
 | 12/25 | [Sharing a verified page](https://github.com/deploypop/.github/blob/main/build-log/README.md#sharing-a-verified-page) | 新版分享页已上线，实测配速计算器的页面二维码、分享图和复制文案都打开了同一公网版本。 |
 | 12/25 | [Checking the page after publishing](https://github.com/deploypop/.github/blob/main/build-log/README.md#checking-the-page-after-publishing) | 新发布的手冲计算器通过了桌面和手机首页验收，官网现已支持进度查询中断后自动重试。 |
-| 12/25 | [Drag and drop a website](https://github.com/deploypop/.github/blob/main/build-log/README.md#drag-and-drop-a-website) | 将专注钟文件夹拖到官网发布后，未登录访客顺利完成一分钟倒计时并重新开始。 |
 
 <!-- deploypop:end -->
