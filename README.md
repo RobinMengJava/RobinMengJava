@@ -10,7 +10,7 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/25 | [Checking the page after publishing](https://github.com/deploypop/.github/blob/main/build-log/README.md#checking-the-page-after-publishing) | 官网和 CLI 0.3.0 已上线发布前诊断与 Chrome 首页检查，桌面和手机宽度均已实测。 |
+| 12/25 | [Checking the page after publishing](https://github.com/deploypop/.github/blob/main/build-log/README.md#checking-the-page-after-publishing) | 新发布的手冲计算器通过了桌面和手机首页验收，官网现已支持进度查询中断后自动重试。 |
 | 12/25 | [Drag and drop a website](https://github.com/deploypop/.github/blob/main/build-log/README.md#drag-and-drop-a-website) | 将专注钟文件夹拖到官网发布后，未登录访客顺利完成一分钟倒计时并重新开始。 |
 | 12/25 | [Install the publishing skill with one command](https://github.com/deploypop/.github/blob/main/build-log/README.md#install-the-publishing-skill-with-one-command) | 实测一条命令安装 Skill 0.2.1 后，两个助手入口都能自动获取 CLI 0.2.0 并完成文件预检。 |
 
