@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/24 | [Publishing our homepage with DeployPop](https://github.com/deploypop/.github/blob/main/build-log/README.md#publishing-our-homepage-with-deploypop) | 我们用 DeployPop 发布了中英文官网，两段录像按需加载，野餐示例仍然可以独立访问。 |
-| 12/24 | [Sharing a first web page](https://github.com/deploypop/.github/blob/main/build-log/README.md#sharing-a-first-web-page) | 实测在已配置的 Codex 项目里用一句话重新发布野餐页，点一次授权后拿到专属短网址。 |
-| 12/24 | [Rebuilding CLI 0.1.1 from the Git tag](https://github.com/deploypop/.github/blob/main/build-log/README.md#rebuilding-cli-011-from-the-git-tag) | 实测从 GitHub 的 v0.1.1 标签下载源码重新打包，所得文件与 npm 正式包的 SHA-512 一致。 |
+| 12/25 | [Checking the page after publishing](https://github.com/deploypop/.github/blob/main/build-log/README.md#checking-the-page-after-publishing) | 官网和 CLI 0.3.0 已上线发布前诊断与 Chrome 首页检查，桌面和手机宽度均已实测。 |
+| 12/25 | [Drag and drop a website](https://github.com/deploypop/.github/blob/main/build-log/README.md#drag-and-drop-a-website) | 将专注钟文件夹拖到官网发布后，未登录访客顺利完成一分钟倒计时并重新开始。 |
+| 12/25 | [Install the publishing skill with one command](https://github.com/deploypop/.github/blob/main/build-log/README.md#install-the-publishing-skill-with-one-command) | 实测一条命令安装 Skill 0.2.1 后，两个助手入口都能自动获取 CLI 0.2.0 并完成文件预检。 |
 
 <!-- deploypop:end -->
