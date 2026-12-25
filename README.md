@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
+| 12/26 | [App traffic in My Apps](https://github.com/deploypop/.github/blob/main/build-log/README.md#app-traffic-in-my-apps) | 本地实测两个网址共计 4 次浏览，估算 2 位访客，正式环境尚未启用统计。 |
 | 12/26 | [First publish on a chosen subdomain](https://github.com/deploypop/.github/blob/main/build-log/README.md#first-publish-on-a-chosen-subdomain) | 公网实测首发用时 24.2 秒，后台原址更新用时 16.0 秒，旧二维码能打开新版。 |
 | 12/26 | [Homepage checks in the standalone skill](https://github.com/deploypop/.github/blob/main/build-log/README.md#homepage-checks-in-the-standalone-skill) | 独立 Skill 0.3.0 已发布，实测能在上传前提示缺失图片和依赖本机的接口。 |
-| 12/26 | [Waiting for HTTPS during a first publish](https://github.com/deploypop/.github/blob/main/build-log/README.md#waiting-for-https-during-a-first-publish) | 官网已更新 HTTPS 检查，隔离实测中旧版返回 502，新版首次请求就核对成功。 |
 
 <!-- deploypop:end -->
