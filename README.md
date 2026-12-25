@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/25 | [Choosing a subdomain and finding an app](https://github.com/deploypop/.github/blob/main/build-log/README.md#choosing-a-subdomain-and-finding-an-app) | 官网已上线「我的应用」和自选子域名，新地址的公网发布与后台原址更新仍待验收。 |
-| 12/25 | [Sharing a verified page](https://github.com/deploypop/.github/blob/main/build-log/README.md#sharing-a-verified-page) | 新版分享页已上线，实测配速计算器的页面二维码、分享图和复制文案都打开了同一公网版本。 |
-| 12/25 | [Checking the page after publishing](https://github.com/deploypop/.github/blob/main/build-log/README.md#checking-the-page-after-publishing) | 新发布的手冲计算器通过了桌面和手机首页验收，官网现已支持进度查询中断后自动重试。 |
+| 12/26 | [First publish on a chosen subdomain](https://github.com/deploypop/.github/blob/main/build-log/README.md#first-publish-on-a-chosen-subdomain) | 公网实测首发用时 24.2 秒，后台原址更新用时 16.0 秒，旧二维码能打开新版。 |
+| 12/26 | [Homepage checks in the standalone skill](https://github.com/deploypop/.github/blob/main/build-log/README.md#homepage-checks-in-the-standalone-skill) | 独立 Skill 0.3.0 已发布，实测能在上传前提示缺失图片和依赖本机的接口。 |
+| 12/26 | [Waiting for HTTPS during a first publish](https://github.com/deploypop/.github/blob/main/build-log/README.md#waiting-for-https-during-a-first-publish) | 官网已更新 HTTPS 检查，隔离实测中旧版返回 502，新版首次请求就核对成功。 |
 
 <!-- deploypop:end -->
