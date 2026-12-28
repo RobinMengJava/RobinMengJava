@@ -10,8 +10,8 @@
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/26 | [App traffic in My Apps](https://github.com/deploypop/.github/blob/main/build-log/README.md#app-traffic-in-my-apps) | 本地实测两个网址共计 4 次浏览，估算 2 位访客，正式环境尚未启用统计。 |
-| 12/26 | [First publish on a chosen subdomain](https://github.com/deploypop/.github/blob/main/build-log/README.md#first-publish-on-a-chosen-subdomain) | 公网实测首发用时 24.2 秒，后台原址更新用时 16.0 秒，旧二维码能打开新版。 |
-| 12/26 | [Homepage checks in the standalone skill](https://github.com/deploypop/.github/blob/main/build-log/README.md#homepage-checks-in-the-standalone-skill) | 独立 Skill 0.3.0 已发布，实测能在上传前提示缺失图片和依赖本机的接口。 |
+| 12/28 | [Connect a custom domain](https://github.com/deploypop/.github/blob/main/build-log/README.md#connect-a-custom-domain) | 独立域名绑定已上线，隔离测试验证了 HTTPS 访问和解绑，第三方域名的公网证书签发仍待实测。 |
+| 12/28 | [Local agents fix and retest projects](https://github.com/deploypop/.github/blob/main/build-log/README.md#local-agents-fix-and-retest-projects) | DeployPop Skill 0.5.0 已发布，实测本地 Agent 能修改静态网页和 Node.js 示例源码并复检。 |
+| 12/28 | [Fix website files before publishing](https://github.com/deploypop/.github/blob/main/build-log/README.md#fix-website-files-before-publishing) | 官网已支持在浏览器本机修复常见资源路径，也能复制修复任务给本地 AI。 |
 
 <!-- deploypop:end -->
