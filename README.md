@@ -22,8 +22,8 @@ AI 让越来越多人能做出自己的网页。我们希望，发布网页也�
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/28 | [Connect a custom domain](https://github.com/deploypop/.github/blob/main/build-log/README.md#connect-a-custom-domain) | 独立域名绑定已上线，隔离测试验证了 HTTPS 访问和解绑，第三方域名的公网证书签发仍待实测。 |
-| 12/28 | [Local agents fix and retest projects](https://github.com/deploypop/.github/blob/main/build-log/README.md#local-agents-fix-and-retest-projects) | DeployPop Skill 0.5.0 已发布，实测本地 Agent 能修改静态网页和 Node.js 示例源码并复检。 |
-| 12/28 | [Fix website files before publishing](https://github.com/deploypop/.github/blob/main/build-log/README.md#fix-website-files-before-publishing) | 官网已支持在浏览器本机修复常见资源路径，也能复制修复任务给本地 AI。 |
+| 12/28 | [Signed updates for the DeployPop Skill](https://github.com/deploypop/.github/blob/main/build-log/README.md#signed-updates-for-the-deploypop-skill) | Skill 0.6.0 已发布，旧版需手动安装一次，此后使用时自动检查兼容更新。 |
+| 12/28 | [Redesigned website with install steps](https://github.com/deploypop/.github/blob/main/build-log/README.md#redesigned-website-with-install-steps) | 官网新版已上线，写明 Skill 和 CLI 的安装步骤，并加了一段约 26 秒的发布演示动画。 |
+| 12/28 | [HTML sign-in emails](https://github.com/deploypop/.github/blob/main/build-log/README.md#html-sign-in-emails) | 新版中英文验证码邮件已上线，实测在 Gmail 网页版收到邮件并用验证码登录了官网。 |
 
 <!-- deploypop:end -->
