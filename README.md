@@ -1,6 +1,18 @@
 [![Building DeployPop](./building-deploypop.png)](https://github.com/deploypop)
 
-<p align="center"><strong>Hi, I'm Robin.</strong> I'm building DeployPop to help you get your app off <code>localhost</code>.<br>写了 8 年后端。最近在做 DeployPop，想让你发个链接就能分享自己的应用。</p>
+## Hi, I'm Robin 👋
+
+I'm a software engineer with 8 years of experience. A few friends and I are building [DeployPop](https://github.com/deploypop), a tool that makes it easy for anyone to publish a website.
+
+AI has made it easier for more people to build their own web pages. We want publishing them to be just as easy.
+
+我是 Robin，一个写了 8 年代码的工程师。
+
+最近和几个朋友一起做了一个网页部署工具，叫 [DeployPop](https://github.com/deploypop)。
+
+AI 让越来越多人能做出自己的网页。我们希望，发布网页也能一样简单。
+
+<p align="center"><strong><a href="https://hello.apps.deploypop.com/">Try DeployPop for free · 免费体验 DeployPop</a></strong></p>
 
 <p align="center"><a href="https://github.com/deploypop/.github/blob/main/build-log/README.md">Build log</a> · <a href="https://github.com/deploypop/.github/blob/main/build-log/README.zh-CN.md">开发日志</a> · <a href="https://github.com/deploypop/.github/blob/main/architecture/README.zh-CN.md">架构图</a> · <a href="https://x.com/MengRobin146940">X</a> · <a href="https://www.youtube.com/@deploypop">YouTube</a></p>
 
