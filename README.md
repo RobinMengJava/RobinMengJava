@@ -22,8 +22,8 @@ AI 让越来越多人能做出自己的网页。我们希望，发布网页也�
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/30 | [Go deployment with the npm CLI](https://github.com/deploypop/.github/blob/main/build-log/README.md#go-deployment-with-the-npm-cli) | 实测用 npm CLI 将 Go 应用原址更新为 Gin，临时启用代理后下载了 30 个模块，现已恢复原配置。 |
-| 12/30 | [CLI and signed Skill release](https://github.com/deploypop/.github/blob/main/build-log/README.md#cli-and-signed-skill-release) | CLI 0.5.0 和 Skill 0.7.0 已发布，实测 Skill 0.6.0 能自动升级并离线检查 Go 项目。 |
+| 12/30 | [Go deployment with the npm CLI](https://github.com/deploypop/.github/blob/main/build-log/README.md#go-deployment-with-the-npm-cli) | 托管版已通过签名升级启用 Go 官方代理，实测 Gin 原址更新命中 30 个模块、下载 1 个。 |
+| 12/30 | [CLI and signed Skill release](https://github.com/deploypop/.github/blob/main/build-log/README.md#cli-and-signed-skill-release) | CLI 0.5.1 和签名 Skill 0.7.1 已发布，实测新版能针对 Go 构建失败给出排查建议。 |
 | 12/29 | [Upgrading DeployPop with its own CLI](https://github.com/deploypop/.github/blob/main/build-log/README.md#upgrading-deploypop-with-its-own-cli) | 我们用本地源码运行 CLI 完成了平台升级，公网访问和邮件登录实测通过。 |
 
 <!-- deploypop:end -->
