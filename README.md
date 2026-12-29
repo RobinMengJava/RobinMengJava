@@ -22,8 +22,8 @@ AI 让越来越多人能做出自己的网页。我们希望，发布网页也�
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
+| 12/30 | [Go deployment with the npm CLI](https://github.com/deploypop/.github/blob/main/build-log/README.md#go-deployment-with-the-npm-cli) | 实测用 npm CLI 0.5.0 发布了一个只用标准库的 Go 应用，访客点击按钮能收到新的响应。 |
 | 12/30 | [CLI and signed Skill release](https://github.com/deploypop/.github/blob/main/build-log/README.md#cli-and-signed-skill-release) | CLI 0.5.0 和 Skill 0.7.0 已发布，实测 Skill 0.6.0 能自动升级并离线检查 Go 项目。 |
 | 12/29 | [Upgrading DeployPop with its own CLI](https://github.com/deploypop/.github/blob/main/build-log/README.md#upgrading-deploypop-with-its-own-cli) | 我们用本地源码运行 CLI 完成了平台升级，公网访问和邮件登录实测通过。 |
-| 12/29 | [Preview and publishing prototype](https://github.com/deploypop/.github/blob/main/build-log/README.md#preview-and-publishing-prototype) | 本地原型已在 15 档窗口宽度下验证，连续切换控制台栏目无需重复打开菜单。 |
 
 <!-- deploypop:end -->
