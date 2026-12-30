@@ -22,8 +22,8 @@ AI 让越来越多人能做出自己的网页。我们希望，发布网页也�
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
+| 12/31 | [My apps waits for session recovery](https://github.com/deploypop/.github/blob/main/build-log/README.md#my-apps-waits-for-session-recovery) | 已上线「我的应用」闪屏修复，隔离测试中已登录用户在等待和重试时都没有看到登录表单。 |
 | 12/31 | [Google sign-in without a second code](https://github.com/deploypop/.github/blob/main/build-log/README.md#google-sign-in-without-a-second-code) | Google 免重复收码已上线，隔离测试可直接打开原应用列表，真实账号登录待验证。 |
 | 12/30 | [Google and GitHub sign-in buttons](https://github.com/deploypop/.github/blob/main/build-log/README.md#google-and-github-sign-in-buttons) | 主站已上线 Google 测试入口和 GitHub 登录入口，实测可打开授权页，真实账号登录待验证。 |
-| 12/30 | [Website-only releases](https://github.com/deploypop/.github/blob/main/build-log/README.md#website-only-releases) | 官网自有代码已按 MIT 开源，独立发布与回退通过隔离演练，生产环境尚未启用。 |
 
 <!-- deploypop:end -->
