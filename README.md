@@ -22,8 +22,8 @@ AI 让越来越多人能做出自己的网页。我们希望，发布网页也�
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
-| 12/30 | [Go deployment with the npm CLI](https://github.com/deploypop/.github/blob/main/build-log/README.md#go-deployment-with-the-npm-cli) | 托管版已通过签名升级启用 Go 官方代理，实测 Gin 原址更新命中 30 个模块、下载 1 个。 |
-| 12/30 | [CLI and signed Skill release](https://github.com/deploypop/.github/blob/main/build-log/README.md#cli-and-signed-skill-release) | CLI 0.5.1 和签名 Skill 0.7.1 已发布，实测新版能针对 Go 构建失败给出排查建议。 |
-| 12/29 | [Upgrading DeployPop with its own CLI](https://github.com/deploypop/.github/blob/main/build-log/README.md#upgrading-deploypop-with-its-own-cli) | 我们用本地源码运行 CLI 完成了平台升级，公网访问和邮件登录实测通过。 |
+| 12/31 | [Google sign-in without a second code](https://github.com/deploypop/.github/blob/main/build-log/README.md#google-sign-in-without-a-second-code) | Google 免重复收码已上线，隔离测试可直接打开原应用列表，真实账号登录待验证。 |
+| 12/30 | [Google and GitHub sign-in buttons](https://github.com/deploypop/.github/blob/main/build-log/README.md#google-and-github-sign-in-buttons) | 主站已上线 Google 测试入口和 GitHub 登录入口，实测可打开授权页，真实账号登录待验证。 |
+| 12/30 | [Website-only releases](https://github.com/deploypop/.github/blob/main/build-log/README.md#website-only-releases) | 官网自有代码已按 MIT 开源，独立发布与回退通过隔离演练，生产环境尚未启用。 |
 
 <!-- deploypop:end -->
