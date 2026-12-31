@@ -22,8 +22,8 @@ AI 让越来越多人能做出自己的网页。我们希望，发布网页也�
 
 | 日期 | Topic | 进展 |
 | --- | --- | --- |
+| 12/31 | [Recovering an upload receipt](https://github.com/deploypop/.github/blob/main/build-log/README.md#recovering-an-upload-receipt) | 隔离测试中，连续丢失三次响应后，CLI 找回了原发布任务，文件只传一次，修复尚未上线。 |
 | 12/31 | [Runtime settings and outbound HTTPS](https://github.com/deploypop/.github/blob/main/build-log/README.md#runtime-settings-and-outbound-https) | Skill 0.8.1 已上线，四个旧版实测可自动升级，环境变量在部署时确认。 |
 | 12/31 | [My apps waits for session recovery](https://github.com/deploypop/.github/blob/main/build-log/README.md#my-apps-waits-for-session-recovery) | 已上线「我的应用」闪屏修复，隔离测试中已登录用户在等待和重试时都没有看到登录表单。 |
-| 12/31 | [Google sign-in without a second code](https://github.com/deploypop/.github/blob/main/build-log/README.md#google-sign-in-without-a-second-code) | Google 免重复收码已上线，隔离测试可直接打开原应用列表，真实账号登录待验证。 |
 
 <!-- deploypop:end -->
